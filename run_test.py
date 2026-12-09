@@ -30,11 +30,11 @@ HERE = Path(__file__).parent
 BASE_URL = "https://llm.chutes.ai/v1"
 
 # USD per 1M tokens: (input, output, cached input).
-# Re-check against https://llm.chutes.ai/v1/models before publishing.
+# Chutes prices on December 8, 2026. Re-check against https://llm.chutes.ai/v1/models before you run.
 PRICES = {
-    "moonshotai/Kimi-K2.6-TEE": (0.39, 1.80, 0.039),
+    "moonshotai/Kimi-K2.6-TEE": (0.54, 2.28, 0.054),
     "moonshotai/Kimi-K2.7-Code": (0.832, 3.50, 0.167),
-    "moonshotai/Kimi-K3-TEE": (1.85, 9.50, 0.185),
+    "moonshotai/Kimi-K3-TEE": (1.85, 9.50, 0.14),
 }
 
 MAX_TURNS = 20

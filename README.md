@@ -25,23 +25,28 @@ python run_test.py --runs 1                          # quick check
 python run_test.py --models moonshotai/Kimi-K3-TEE   # one model
 ```
 
-You need a Chutes account with credit. Our full run (9 runs) cost about $0.28.
-Before you run it, update `PRICES` in `run_test.py` from https://llm.chutes.ai/v1/models.
+You need a Chutes account with credit. At current prices, our full run (9 runs) comes to about $0.31.
+`PRICES` in `run_test.py` holds Chutes prices from December 8, 2026. Check them against
+https://llm.chutes.ai/v1/models before you run, since prices change.
 
 Settings: temperature 1.0, up to 16,384 output tokens per call, up to 20 turns per run,
 up to 3 retries per request.
 
-## Our results (November 30, 2026)
+## Our results
+
+We ran the test on November 30, 2026. Costs are calculated from the recorded token counts using
+Chutes prices on December 8, 2026 (USD per 1M tokens, input / output / cached input):
+Kimi-K2.7-Code $0.832 / $3.50 / $0.167, Kimi-K3-TEE $1.85 / $9.50 / $0.14,
+Kimi-K2.6-TEE $0.54 / $2.28 / $0.054.
 
 | Model | Passed | Avg time per run | Avg tokens (input / output) | Input billed at cached rate | Cost per completed task |
 | --- | --- | --- | --- | --- | --- |
 | Kimi-K2.7-Code | 3/3 | 59 s | 15,071 / 5,862 | 56% | $0.0274 |
-| Kimi-K2.6-TEE | 3/3 | 281 s | 27,884 / 11,596 | 4% | $0.0314 |
-| Kimi-K3-TEE | 3/3 | 104 s | 10,283 / 3,149 | 78% | $0.0356 |
+| Kimi-K3-TEE | 3/3 | 104 s | 10,283 / 3,149 | 78% | $0.0352 |
+| Kimi-K2.6-TEE | 3/3 | 281 s | 27,884 / 11,596 | 4% | $0.0410 |
 
-This is one task with three runs per model, not a benchmark. Raw output is in `results_2026-11-30/`:
-`results.csv` (one row per run), `test_output.txt` (the script's printed log) and
-`kimi_models.json` (the Kimi entries from the Chutes model list on the test day).
+This is one task with three runs per model, not a benchmark. `results_2026-11-30/results.csv`
+has one row per run, with token counts, time, turns and cost.
 
 ## Files
 
@@ -50,4 +55,4 @@ This is one task with three runs per model, not a benchmark. Raw output is in `r
 - `task/cart.py`, `task/test_cart.py`: the broken starting code and the visible tests
 - `hidden_tests.py`: the 4 tests the model never sees
 - `kimi_tool_call.py`: the tool-calling example from the article
-- `results_2026-11-30/`: our raw results
+- `results_2026-11-30/results.csv`: one row per run

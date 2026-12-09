@@ -1,10 +1,10 @@
 input,cached,output,reasoning,turns,retries,finish,seconds,passed,test_summary,cost,model,run
-24805,1024,10736,0,4,0,stop,269.0,True,"14 passed, 1 warning in 0.03s",0.028639326,moonshotai/Kimi-K2.6-TEE,1
-33908,1088,15326,0,4,0,stop,327.5,True,"14 passed, 1 warning in 0.03s",0.040429032,moonshotai/Kimi-K2.6-TEE,2
-24940,1024,8726,0,5,0,stop,246.8,True,"14 passed, 1 warning in 0.02s",0.025073976,moonshotai/Kimi-K2.6-TEE,3
-14966,7680,5806,5010,4,0,stop,61.3,True,"14 passed, 1 warning in 0.03s",0.027665512,moonshotai/Kimi-K2.7-Code,1
-16870,9728,6767,5939,4,0,stop,68.0,True,"14 passed, 1 warning in 0.02s",0.03125122,moonshotai/Kimi-K2.7-Code,2
-13377,7936,5013,4201,4,0,stop,48.7,True,"14 passed, 1 warning in 0.03s",0.023397723999999998,moonshotai/Kimi-K2.7-Code,3
-10154,8192,3090,0,4,0,stop,100.6,True,"14 passed, 1 warning in 0.03s",0.03450022,moonshotai/Kimi-K3-TEE,1
-10683,8192,3345,0,4,0,stop,111.8,True,"14 passed, 1 warning in 0.03s",0.037901370000000004,moonshotai/Kimi-K3-TEE,2
-10013,7680,3012,0,4,0,stop,98.2,True,"14 passed, 1 warning in 0.03s",0.034350849999999995,moonshotai/Kimi-K3-TEE,3
+24805,1024,10736,0,4,0,stop,269.0,True,"14 passed, 1 warning in 0.03s",0.037375,moonshotai/Kimi-K2.6-TEE,1
+33908,1088,15326,0,4,0,stop,327.5,True,"14 passed, 1 warning in 0.03s",0.052725,moonshotai/Kimi-K2.6-TEE,2
+24940,1024,8726,0,5,0,stop,246.8,True,"14 passed, 1 warning in 0.02s",0.032865,moonshotai/Kimi-K2.6-TEE,3
+14966,7680,5806,5010,4,0,stop,61.3,True,"14 passed, 1 warning in 0.03s",0.027666,moonshotai/Kimi-K2.7-Code,1
+16870,9728,6767,5939,4,0,stop,68.0,True,"14 passed, 1 warning in 0.02s",0.031251,moonshotai/Kimi-K2.7-Code,2
+13377,7936,5013,4201,4,0,stop,48.7,True,"14 passed, 1 warning in 0.03s",0.023398,moonshotai/Kimi-K2.7-Code,3
+10154,8192,3090,0,4,0,stop,100.6,True,"14 passed, 1 warning in 0.03s",0.034132,moonshotai/Kimi-K3-TEE,1
+10683,8192,3345,0,4,0,stop,111.8,True,"14 passed, 1 warning in 0.03s",0.037533,moonshotai/Kimi-K3-TEE,2
+10013,7680,3012,0,4,0,stop,98.2,True,"14 passed, 1 warning in 0.03s",0.034006,moonshotai/Kimi-K3-TEE,3
