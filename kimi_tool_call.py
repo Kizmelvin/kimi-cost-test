@@ -29,7 +29,7 @@ messages = [{
 
 # 1. Ask the question and tell the model about the tool
 response = client.chat.completions.create(
-    model="moonshotai/Kimi-K2.7-Code",
+    model="moonshotai/Kimi-K3-TEE",
     messages=messages,
     tools=tools,
     max_tokens=4096,
@@ -55,7 +55,7 @@ if message.tool_calls:
 
     # 4. Ask again, so the model can answer using the tool result
     response = client.chat.completions.create(
-        model="moonshotai/Kimi-K2.7-Code",
+        model="moonshotai/Kimi-K3-TEE",
         messages=messages,
         tools=tools,
         max_tokens=4096,
